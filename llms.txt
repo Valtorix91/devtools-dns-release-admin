@@ -1,0 +1,19 @@
+# devtools-dns-release-admin
+
+> A single-binary Go admin service for publishing developer-tools DNS release markers.
+
+## What this repository proves
+
+User outcome: Publish and inspect a release marker through a compact Go service.
+Use case: DNS release admin
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: go
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `dns.record.upsert`
+
+Infrai capabilities used: dns.domain.get, dns.record.upsert, dns.record.list
+Runnable entry points: `cmd/dns-admin/main.go`
+Verification sources: `dns/client_test.go`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
